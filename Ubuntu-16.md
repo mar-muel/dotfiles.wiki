@@ -15,4 +15,4 @@
 
 
 ## Rsync with single output progress (even with many files)
-rsync -a --info=progress2 <source> <target>
+`rsync -a --info=progress2 <source> <target>`
