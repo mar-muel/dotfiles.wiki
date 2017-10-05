@@ -14,5 +14,5 @@
 5. open vim, `:PluginInstall`
 
 
-# Rsync with single output progress (even with many files)
+## Rsync with single output progress (even with many files)
 rsync -a --info=progress2 <source> <target>
