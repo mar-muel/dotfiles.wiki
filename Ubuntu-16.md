@@ -16,3 +16,9 @@
 
 ## Rsync with single output progress (even with many files)
 `rsync -a --info=progress2 <source> <target>`
+
+## UTF-8 compatibility
+add to `/etc/environment`
+```
+LC_ALL="en_US.UTF-8"
+```
